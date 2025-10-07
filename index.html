@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Uppu Deekshitha — Data Analyst Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div class="intro">
+        <h1>Uppu Deekshitha</h1>
+        <p class="role">Aspiring Data Analyst • GATE DA 2026 candidate</p>
+        <p class="location">Hyderabad, Telangana, India • <a href="mailto:deekshithauppu41@gmail.com">deekshithauppu41@gmail.com</a></p>
+        <div class="links">
+          <a class="btn" href="https://github.com/deekshitha2005-03" target="_blank">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/deekshitha-uppu" target="_blank">LinkedIn</a>
+          <a class="btn outline" href="/Deekshitha_Portfolio.pdf" target="_blank">Download PDF</a>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="assets/profile.png" alt="Uppu Deekshitha">
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="skills card">
+      <h2>Skills</h2>
+      <p class="muted">Languages, libraries & tools I use</p>
+      <div class="skill-list">
+        <div class="skill">
+          <div class="skill-title">Python <span class="percent">90%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">SQL <span class="percent">85%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:85%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">Power BI <span class="percent">80%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:80%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">Pandas / NumPy <span class="percent">88%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:88%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">Machine Learning <span class="percent">75%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:75%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects card">
+      <h2>Selected Projects</h2>
+      <div class="project-grid">
+        <article class="project">
+          <h3>Customer Churn Analysis</h3>
+          <p>Logistic Regression model, EDA, and Power BI dashboard to visualize churn drivers.</p>
+          <p class="meta">Python • Pandas • Power BI</p>
+          <a class="link" href="https://github.com/deekshitha2005-03/customer-churn" target="_blank">View on GitHub →</a>
+        </article>
+
+        <article class="project">
+          <h3>Delinquency Risk Prediction</h3>
+          <p>Identified missing data, anomalies, and key risk factors affecting loan delinquency.</p>
+          <p class="meta">Python • NumPy • Seaborn</p>
+          <a class="link" href="https://github.com/deekshitha2005-03/delinquency-risk" target="_blank">View on GitHub →</a>
+        </article>
+
+        <article class="project">
+          <h3>Sales EDA & Dashboard</h3>
+          <p>Exploratory analysis of sales data to find top categories and build an interactive dashboard.</p>
+          <p class="meta">Excel • Matplotlib • Power BI</p>
+          <a class="link" href="https://github.com/deekshitha2005-03/sales-eda" target="_blank">View on GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="internships card">
+      <h2>Internships & Certifications</h2>
+      <ul>
+        <li><strong>Data Science Intern</strong> — Future Interns (Certificate + LOR)</li>
+        <li><strong>Data Analyst Intern</strong> — ShadowFox</li>
+        <li>Deloitte & Tata GenAI Job Simulations (Forage)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Uppu Deekshitha — Data Analyst Portfolio • Hyderabad</p>
+    </div>
+  </footer>
+
+  <script>
+    // small script to set current year
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
